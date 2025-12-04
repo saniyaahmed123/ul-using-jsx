@@ -1,0 +1,37 @@
+body{
+    margin: 0;
+    font-family:cursive;
+    background-color: #e2eaff;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+}
+.container{
+    width: 400px;
+    background-color: rgb(202, 216, 246);
+    align-items: center;
+    justify-content: center;
+    padding: 100px;
+    margin: 50px;
+    border-radius: 15px;
+    border: 2px solid rgb(155, 173, 205);
+}
+ul{
+    list-style-type: none;
+    padding: 0;
+
+}
+li{
+    margin-top: 20px;
+    font-size: 25px;
+}
+h1{
+    margin-bottom: 30px;
+     align-items: center;
+     justify-content: center;
+     text-align: center;
+     color :rgb(29, 24, 89);
+     text-transform: capitalize;
+     font-family: cursive;
+     font-size: 35px;
+}
